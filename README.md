@@ -1,49 +1,41 @@
-#  Multi-Task Image AI Desktop Application
+# Unified Image Analysis System
 
-This is a PyQt5-based standalone desktop application that integrates **Image Classification**, **Image Recognition**, and **Anomaly Detection** into a single GUI. It was developed as part of a diploma-level project by **Gouri Abhinash**.
+**Multi-task image AI desktop application.**
 
-##  Project Summary
+## Overview
 
-This application allows users to:
+A diploma-level PyQt5 application developed by Gouri Abhinash for image classification, recognition and anomaly detection.
 
--  Upload any image file
--  Perform image classification (CIFAR-100 classes)
--  Run feature recognition
--  Detect anomalies using an Autoencoder
-- View individual results in separate output panels
-- Interact through a modern and responsive PyQt5 GUI
+## Key Features
 
----
+| Capability | Description |
+| --- | --- |
+| Classification | CIFAR-100 image classes |
+| Recognition | CNN-based recognition pipeline |
+| Anomaly detection | Autoencoder with MSE threshold |
+| Preprocessing | Resizes images to 32 × 32 pixels |
+| Interface | Separate result panels in PyQt5 |
 
-##  Project Structure
+## Project Structure
 
-Abhimodel/
-├── src/
-│ ├── app.py # Main PyQt5 application
-│ ├── models/
-│ │ ├── image_classification.py
-│ │ ├── image_recognition.py
-│ │ └── anomaly_detection.py
-│ ├── saved_models/
-│ │ ├── classification_models_combined.pth
-│ │ ├── recognition_models_combined.pth
-│ │ └── autoencoder_models_combined.pth
-│ ├── requirements.txt
-│ └── README.md
+```text
+src/
+├── app.py
+├── models/
+│   ├── image_classification.py
+│   ├── image_recognition.py
+│   └── anomaly_detection.py
+├── saved_models/
+│   ├── classification_models_combined.pth
+│   ├── recognition_models_combined.pth
+│   └── autoencoder_models_combined.pth
+└── requirements.txt
+```
 
----
+## Getting Started
 
-##  Features
+From `src/`, install dependencies with `pip install -r requirements.txt` and run `python app.py`. Ensure the model weights are available in the expected locations.
 
-| Feature             | Description                                                                 |
-|---------------------|-----------------------------------------------------------------------------|
-| Image Classification| Uses a custom model trained on CIFAR-100                       
-|
-| Image Recognition   | Identifies entities using CNN recognition pipeline       
-|
-| Anomaly Detection   | Uses an Autoencoder to determine image anomaly by MSE                  threshold             |
-| GUI Design          | Built with PyQt5 and displays results in separated output areas                 |
-| Image Resize        | All uploaded images are auto-resized to `32x32` before inference             |
+## Status
 
----
-
+Academic prototype; model performance has not been independently verified.
