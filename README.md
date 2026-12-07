@@ -1,4 +1,12 @@
-# Unified Image Analysis System
+# Unified Image Analysis
+
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="Unified Image Analysis — Classification, recognition &amp; anomaly detection" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#key-features">Key Features</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a>
+</p>
 
 **Multi-task image AI desktop application.**
 
